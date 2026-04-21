@@ -1,0 +1,89 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "languageEnglish": "English",
+    "languageMyanmar": "မြန်မာ",
+    "languageGroupLabel": "Language"
+  },
+  "app": {
+    "title": "Book & Friends",
+    "tagline": "Read together. Track chapter progress. Discuss in one thread."
+  },
+  "auth": {
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "toggleToSignIn": "Already have an account? Sign in",
+    "toggleToSignUp": "Need an account? Sign up",
+    "resetPassword": "Reset password"
+  },
+  "errors": {
+    "enterEmailForReset": "Enter your email first, then click reset password.",
+    "avatarMime": "Use a JPEG, PNG, or WebP image.",
+    "avatarSize": "Image must be 2 MB or smaller.",
+    "createSessionFailed": "Unable to create session.",
+    "chapterOutOfRange": "Chapter must be between 0 and {{max}}."
+  },
+  "toasts": {
+    "avatarUploaded": "Avatar uploaded and saved.",
+    "avatarRemoved": "Avatar removed from profile.",
+    "profileSaved": "Profile saved.",
+    "passwordResetSent": "Password reset email sent."
+  },
+  "nav": {
+    "allSessions": "All Sessions",
+    "mySessions": "My Sessions",
+    "profile": "Profile",
+    "signOut": "Sign out"
+  },
+  "profile": {
+    "title": "Profile",
+    "defaultReaderName": "Reader",
+    "displayNamePlaceholder": "Display name",
+    "avatarOptional": "Avatar (optional)",
+    "noAvatarYet": "No avatar yet",
+    "uploading": "Uploading…",
+    "uploadImage": "Upload image",
+    "removeAvatar": "Remove avatar",
+    "pasteImageUrl": "Or paste an image URL",
+    "imageUrlPlaceholder": "https://…",
+    "saveProfile": "Save profile"
+  },
+  "createSession": {
+    "title": "Create Session",
+    "bookTitle": "Book title",
+    "author": "Author",
+    "totalChapters": "Total chapters",
+    "descriptionOptional": "Optional description",
+    "submit": "Create"
+  },
+  "sessions": {
+    "publicTitle": "Public Sessions",
+    "mineTitle": "My Joined Sessions",
+    "memberCount": "{{count}} member(s)",
+    "notJoined": "Not joined",
+    "empty": "No sessions here yet."
+  },
+  "sessionDetail": {
+    "pickSession": "Create or select a session to get started.",
+    "noDescription": "No description yet.",
+    "join": "Join session",
+    "leave": "Leave session",
+    "progressHeading": "Progress (Chapters)",
+    "saveProgress": "Save progress",
+    "discussionHeading": "Discussion (Flat)",
+    "commentPlaceholder": "Share your thought about this chapter…",
+    "postComment": "Post comment",
+    "you": "You",
+    "memberLabel": "Member {{id}}",
+    "chapterLine": "Chapter {{current}}/{{total}}"
+  },
+  "comment": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "removed": "[removed]"
+  }
+}

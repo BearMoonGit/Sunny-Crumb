@@ -1,0 +1,89 @@
+{
+  "common": {
+    "loading": "ဖတ်နေသည်…",
+    "languageEnglish": "English",
+    "languageMyanmar": "မြန်မာ",
+    "languageGroupLabel": "ဘာသာစကား"
+  },
+  "app": {
+    "title": "Book & Friends",
+    "tagline": "အတူစာဖတ်ကြပါ။ ခေါင်းစဉ်အလိုက် တိုးတက်မှုကို မှတ်တမ်းတင်ပါ။ တစ်ချောင်းတည်းသော ဆွေးနွေးချက်တွင် ပါဝင်ပါ။"
+  },
+  "auth": {
+    "emailPlaceholder": "အီးမေးလ်",
+    "passwordPlaceholder": "လျှို့ဝှက်နံပါတ်",
+    "signIn": "ဝင်ရောက်ရန်",
+    "signUp": "အကောင့် ဖန်တီးရန်",
+    "toggleToSignIn": "အကောင့် ရှိပြီးသားလား။ ဝင်ရောက်ပါ",
+    "toggleToSignUp": "အကောင့် လိုအပ်သလား။ စာရင်းသွင်းပါ",
+    "resetPassword": "လျှို့ဝှက်နံပါတ် ပြန်သတ်မှတ်ရန်"
+  },
+  "errors": {
+    "enterEmailForReset": "အီးမေးလ်ထည့်ပါ၊ ထို့နောက် လျှို့ဝှက်နံပါတ် ပြန်သတ်မှတ်ရန် ကိုနှိပ်ပါ။",
+    "avatarMime": "JPEG၊ PNG သို့မဟုတ် WebP ပုံသာ သုံးပါ။",
+    "avatarSize": "ပုံအရွယ်အစား ၂ မီဂါဘိုက် အောက်တွင် ထားပါ။",
+    "createSessionFailed": "အစည်းအဝေးဖန်တီး၍ မရပါ။",
+    "chapterOutOfRange": "ခေါင်းစဉ်နံပါတ် ၀ နှင့် {{max}} ကြားတွင် ရှိရမည်။"
+  },
+  "toasts": {
+    "avatarUploaded": "ပရိုဖိုင်ပုံ တင်ပြီး သိမ်းဆည်းပြီးပါပြီ။",
+    "avatarRemoved": "ပရိုဖိုင်ပုံ ဖယ်ရှားပြီးပါပြီ။",
+    "profileSaved": "ပရိုဖိုင်ကို သိမ်းဆည်းပြီးပါပြီ။",
+    "passwordResetSent": "လျှို့ဝှက်နံပါတ် ပြန်သတ်မှတ်ရန် အီးမေးလ် ပို့ပြီးပါပြီ။"
+  },
+  "nav": {
+    "allSessions": "အစည်းအဝေးအားလုံး",
+    "mySessions": "ကျွန်ုပ်၏ အစည်းအဝေးများ",
+    "profile": "ပရိုဖိုင်",
+    "signOut": "ထွက်ရန်"
+  },
+  "profile": {
+    "title": "ပရိုဖိုင်",
+    "defaultReaderName": "စာဖတ်သူ",
+    "displayNamePlaceholder": "ပြသမည့်အမည်",
+    "avatarOptional": "ပရိုဖိုင်ပုံ (မထည့်လည်း ရ)",
+    "noAvatarYet": "ပုံ မရှိသေးပါ",
+    "uploading": "တင်နေသည်…",
+    "uploadImage": "ပုံ တင်ရန်",
+    "removeAvatar": "ပုံ ဖယ်ရန်",
+    "pasteImageUrl": "သို့မဟုတ် ပုံ လင့်ခ် ကူးထည့်ပါ",
+    "imageUrlPlaceholder": "https://…",
+    "saveProfile": "ပရိုဖိုင် သိမ်းရန်"
+  },
+  "createSession": {
+    "title": "အစည်းအဝေး ဖန်တီးရန်",
+    "bookTitle": "စာအုပ်ခေါင်းစဉ်",
+    "author": "စာရေးဆရာ",
+    "totalChapters": "စုစုပေါင်း ခေါင်းစဉ်အရေအတွက်",
+    "descriptionOptional": "ဖော်ပြချက် (မထည့်လည်း ရ)",
+    "submit": "ဖန်တီးရန်"
+  },
+  "sessions": {
+    "publicTitle": "အများသုံး အစည်းအဝေးများ",
+    "mineTitle": "ကျွန်ုပ် ပါဝင်သော အစည်းအဝေးများ",
+    "memberCount": "အဖွဲ့ဝင် {{count}} ယောက်",
+    "notJoined": "မပါဝင်သေးပါ",
+    "empty": "ဒီမှာ အစည်းအဝေး မရှိသေးပါ။"
+  },
+  "sessionDetail": {
+    "pickSession": "အစည်းအဝေး ဖန်တီးပါ သို့မဟုတ် ရွေးချယ်ပါ။",
+    "noDescription": "ဖော်ပြချက် မရှိသေးပါ။",
+    "join": "အစည်းအဝေးသို့ ဝင်ရန်",
+    "leave": "အစည်းအဝေးမှ ထွက်ရန်",
+    "progressHeading": "တိုးတက်မှု (ခေါင်းစဉ်များ)",
+    "saveProgress": "တိုးတက်မှု သိမ်းရန်",
+    "discussionHeading": "ဆွေးနွေးချက်",
+    "commentPlaceholder": "ဒီခေါင်းစဉ်အကြောင်း စဉ်းစားချက်ကို မျှဝေပါ…",
+    "postComment": "မှတ်ချက် ပို့ရန်",
+    "you": "သင်",
+    "memberLabel": "အဖွဲ့ဝင် {{id}}",
+    "chapterLine": "ခေါင်းစဉ် {{current}}/{{total}}"
+  },
+  "comment": {
+    "save": "သိမ်းရန်",
+    "cancel": "ပယ်ဖျက်ရန်",
+    "edit": "ပြင်ရန်",
+    "delete": "ဖျက်ရန်",
+    "removed": "[ဖယ်ရှားပြီး]"
+  }
+}
